@@ -4887,6 +4887,25 @@
       "breakeven": false,
       "status": "closed",
       "opened_at": "2026-11-24T16:03:47.142743+00:00"
+    },
+    {
+      "id": "07bde7d3",
+      "symbol": "BTC/USD",
+      "direction": "long",
+      "entry": 59323.48,
+      "sl": 59217.6372,
+      "original_sl": 59217.6372,
+      "tps": [
+        59429.3228,
+        59535.1656,
+        59641.0084
+      ],
+      "risk": 105.8428,
+      "rr_final": 3.0,
+      "partials_hit": [],
+      "breakeven": false,
+      "status": "open",
+      "opened_at": "2026-11-29T01:46:21.419475+00:00"
     }
   ],
   "last_trend": {
@@ -4900,7 +4919,7 @@
     },
     "BTC/USD": {
       "trend": "bullish",
-      "updated_at": "2026-11-28T20:40:56.695837+00:00"
+      "updated_at": "2026-11-29T01:46:21.335253+00:00"
     }
   },
   "last_mtf_trend": {
@@ -4913,13 +4932,13 @@
       "updated_at": "2026-11-28T20:40:56.604083+00:00"
     },
     "BTC/USD": {
-      "trend": "bearish",
-      "updated_at": "2026-11-28T20:40:56.737884+00:00"
+      "trend": "ranging",
+      "updated_at": "2026-11-29T01:46:21.379180+00:00"
     }
   },
-  "last_health_ping": "2026-11-28T20:41:07.261478+00:00",
+  "last_health_ping": "2026-11-29T01:46:22.091528+00:00",
   "api_usage": {
-    "date": "2026-11-28",
-    "count": 21
+    "date": "2026-11-29",
+    "count": 3
   }
 }
