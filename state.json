@@ -4908,39 +4908,58 @@
       "breakeven": true,
       "status": "closed",
       "opened_at": "2026-11-29T01:46:21.419475+00:00"
+    },
+    {
+      "id": "d489d0b6",
+      "symbol": "USD/JPY",
+      "direction": "long",
+      "entry": 160.78545,
+      "sl": 160.708179,
+      "original_sl": 160.708179,
+      "tps": [
+        160.862721,
+        160.939991,
+        161.017262
+      ],
+      "risk": 0.077271,
+      "rr_final": 3.0,
+      "partials_hit": [],
+      "breakeven": false,
+      "status": "open",
+      "opened_at": "2026-12-02T09:15:07.722118+00:00"
     }
   ],
   "last_trend": {
     "EUR/USD": {
       "trend": "bearish",
-      "updated_at": "2026-12-01T11:23:30.686622+00:00"
+      "updated_at": "2026-12-02T09:15:07.169797+00:00"
     },
     "USD/JPY": {
       "trend": "bullish",
-      "updated_at": "2026-12-01T11:23:31.002332+00:00"
+      "updated_at": "2026-12-02T09:15:07.497746+00:00"
     },
     "BTC/USD": {
-      "trend": "bearish",
-      "updated_at": "2026-12-01T11:23:31.326230+00:00"
+      "trend": "bullish",
+      "updated_at": "2026-12-02T09:15:12.886505+00:00"
     }
   },
   "last_mtf_trend": {
     "EUR/USD": {
       "trend": "ranging",
-      "updated_at": "2026-12-01T11:23:30.792732+00:00"
+      "updated_at": "2026-12-02T09:15:07.272224+00:00"
     },
     "USD/JPY": {
-      "trend": "bullish",
-      "updated_at": "2026-12-01T11:23:31.104131+00:00"
+      "trend": "ranging",
+      "updated_at": "2026-12-02T09:15:07.606475+00:00"
     },
     "BTC/USD": {
-      "trend": "bullish",
-      "updated_at": "2026-12-01T11:23:31.428472+00:00"
+      "trend": "ranging",
+      "updated_at": "2026-12-02T09:15:12.978346+00:00"
     }
   },
-  "last_health_ping": "2026-12-01T11:24:02.545655+00:00",
+  "last_health_ping": "2026-12-02T09:15:44.988634+00:00",
   "api_usage": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "count": 9
   }
 }
