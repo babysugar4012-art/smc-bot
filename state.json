@@ -4933,7 +4933,7 @@
       "symbol": "EUR/USD",
       "direction": "short",
       "entry": 1.07705,
-      "sl": 1.077359,
+      "sl": 1.07705,
       "original_sl": 1.077359,
       "tps": [
         1.076741,
@@ -4942,8 +4942,10 @@
       ],
       "risk": 0.000309,
       "rr_final": 3.0,
-      "partials_hit": [],
-      "breakeven": false,
+      "partials_hit": [
+        0
+      ],
+      "breakeven": true,
       "status": "open",
       "opened_at": "2026-12-16T10:42:30.701775+00:00"
     },
@@ -4952,7 +4954,7 @@
       "symbol": "USD/JPY",
       "direction": "long",
       "entry": 161.81634,
-      "sl": 161.773162,
+      "sl": 161.81634,
       "original_sl": 161.773162,
       "tps": [
         161.859518,
@@ -4961,8 +4963,10 @@
       ],
       "risk": 0.043178,
       "rr_final": 3.0,
-      "partials_hit": [],
-      "breakeven": false,
+      "partials_hit": [
+        0
+      ],
+      "breakeven": true,
       "status": "open",
       "opened_at": "2026-12-16T10:42:31.189587+00:00"
     }
@@ -4970,34 +4974,34 @@
   "last_trend": {
     "EUR/USD": {
       "trend": "bearish",
-      "updated_at": "2026-12-16T10:42:30.368578+00:00"
+      "updated_at": "2026-12-16T20:06:33.644098+00:00"
     },
     "USD/JPY": {
       "trend": "bullish",
-      "updated_at": "2026-12-16T10:42:31.120838+00:00"
+      "updated_at": "2026-12-16T20:06:35.204336+00:00"
     },
     "BTC/USD": {
       "trend": "bearish",
-      "updated_at": "2026-12-16T10:42:31.570339+00:00"
+      "updated_at": "2026-12-16T20:06:37.789886+00:00"
     }
   },
   "last_mtf_trend": {
     "EUR/USD": {
-      "trend": "ranging",
-      "updated_at": "2026-12-16T10:42:30.409669+00:00"
+      "trend": "bearish",
+      "updated_at": "2026-12-16T20:06:33.957847+00:00"
     },
     "USD/JPY": {
       "trend": "bullish",
-      "updated_at": "2026-12-16T10:42:31.148076+00:00"
+      "updated_at": "2026-12-16T20:06:35.568720+00:00"
     },
     "BTC/USD": {
       "trend": "bearish",
-      "updated_at": "2026-12-16T10:42:31.632913+00:00"
+      "updated_at": "2026-12-16T20:06:38.129119+00:00"
     }
   },
-  "last_health_ping": "2026-12-16T10:43:02.083908+00:00",
+  "last_health_ping": "2026-12-16T20:07:08.971124+00:00",
   "api_usage": {
     "date": "2026-12-16",
-    "count": 9
+    "count": 18
   }
 }
