@@ -4969,6 +4969,25 @@
       "breakeven": true,
       "status": "open",
       "opened_at": "2026-12-16T10:42:31.189587+00:00"
+    },
+    {
+      "id": "3e27355c",
+      "symbol": "BTC/USD",
+      "direction": "short",
+      "entry": 42813.94,
+      "sl": 43017.983,
+      "original_sl": 43017.983,
+      "tps": [
+        42609.897,
+        42405.854,
+        42201.811
+      ],
+      "risk": 204.043,
+      "rr_final": 3.0,
+      "partials_hit": [],
+      "breakeven": false,
+      "status": "open",
+      "opened_at": "2026-12-17T01:29:40.878245+00:00"
     }
   ],
   "last_trend": {
@@ -4982,7 +5001,7 @@
     },
     "BTC/USD": {
       "trend": "bearish",
-      "updated_at": "2026-12-16T20:06:37.789886+00:00"
+      "updated_at": "2026-12-17T01:29:40.821729+00:00"
     }
   },
   "last_mtf_trend": {
@@ -4996,12 +5015,12 @@
     },
     "BTC/USD": {
       "trend": "bearish",
-      "updated_at": "2026-12-16T20:06:38.129119+00:00"
+      "updated_at": "2026-12-17T01:29:40.853585+00:00"
     }
   },
-  "last_health_ping": "2026-12-16T20:07:08.971124+00:00",
+  "last_health_ping": "2026-12-17T01:29:41.508542+00:00",
   "api_usage": {
-    "date": "2026-12-16",
-    "count": 18
+    "date": "2026-12-17",
+    "count": 3
   }
 }
