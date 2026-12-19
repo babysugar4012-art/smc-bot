@@ -5083,7 +5083,8 @@
       "risk": 371.9845,
       "rr_final": 3.0,
       "partials_hit": [
-        0
+        0,
+        1
       ],
       "breakeven": true,
       "status": "open",
@@ -5106,21 +5107,21 @@
   },
   "last_mtf_trend": {
     "EUR/USD": {
-      "trend": "bullish",
-      "updated_at": "2026-12-19T17:46:19.063866+00:00"
+      "trend": "bearish",
+      "updated_at": "2026-12-19T20:45:23.347257+00:00"
     },
     "USD/JPY": {
       "trend": "ranging",
-      "updated_at": "2026-12-19T17:46:19.200378+00:00"
+      "updated_at": "2026-12-19T20:45:23.448962+00:00"
     },
     "BTC/USD": {
-      "trend": "ranging",
-      "updated_at": "2026-12-19T17:46:19.317642+00:00"
+      "trend": "bearish",
+      "updated_at": "2026-12-19T20:45:23.547943+00:00"
     }
   },
   "last_health_ping": "2026-12-19T17:46:49.844825+00:00",
   "api_usage": {
     "date": "2026-12-19",
-    "count": 30
+    "count": 36
   }
 }
