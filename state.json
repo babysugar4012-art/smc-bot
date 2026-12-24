@@ -5132,35 +5132,35 @@
   ],
   "last_trend": {
     "EUR/USD": {
-      "trend": "ranging",
-      "updated_at": "2026-12-23T20:21:10.192116+00:00"
+      "trend": "bearish",
+      "updated_at": "2026-12-24T14:35:48.198261+00:00"
     },
     "USD/JPY": {
-      "trend": "ranging",
-      "updated_at": "2026-12-23T20:21:10.329510+00:00"
+      "trend": "bullish",
+      "updated_at": "2026-12-24T14:35:48.307124+00:00"
     },
     "BTC/USD": {
       "trend": "bullish",
-      "updated_at": "2026-12-24T06:56:10.290191+00:00"
+      "updated_at": "2026-12-24T14:35:48.447774+00:00"
     }
   },
   "last_mtf_trend": {
     "EUR/USD": {
       "trend": "bearish",
-      "updated_at": "2026-12-23T20:21:10.237063+00:00"
+      "updated_at": "2026-12-24T14:35:48.233528+00:00"
     },
     "USD/JPY": {
       "trend": "bullish",
-      "updated_at": "2026-12-23T20:21:10.424068+00:00"
+      "updated_at": "2026-12-24T14:35:48.350645+00:00"
     },
     "BTC/USD": {
       "trend": "ranging",
-      "updated_at": "2026-12-24T06:56:10.408943+00:00"
+      "updated_at": "2026-12-24T14:35:48.478607+00:00"
     }
   },
-  "last_health_ping": "2026-12-24T06:56:11.071760+00:00",
+  "last_health_ping": "2026-12-24T14:36:08.876917+00:00",
   "api_usage": {
     "date": "2026-12-24",
-    "count": 6
+    "count": 15
   }
 }
