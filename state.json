@@ -5145,7 +5145,7 @@
       "rr_final": 3.0,
       "partials_hit": [],
       "breakeven": false,
-      "status": "open",
+      "status": "closed",
       "opened_at": "2026-12-27T00:16:22.255191+00:00"
     }
   ],
@@ -5160,7 +5160,7 @@
     },
     "BTC/USD": {
       "trend": "ranging",
-      "updated_at": "2026-12-27T18:39:38.526799+00:00"
+      "updated_at": "2026-12-27T22:43:48.997280+00:00"
     }
   },
   "last_mtf_trend": {
@@ -5173,13 +5173,13 @@
       "updated_at": "2026-12-27T18:39:38.312742+00:00"
     },
     "BTC/USD": {
-      "trend": "ranging",
-      "updated_at": "2026-12-27T18:39:38.659791+00:00"
+      "trend": "bullish",
+      "updated_at": "2026-12-27T22:43:49.072027+00:00"
     }
   },
-  "last_health_ping": "2026-12-27T18:40:09.532484+00:00",
+  "last_health_ping": "2026-12-27T22:43:50.034382+00:00",
   "api_usage": {
     "date": "2026-12-27",
-    "count": 24
+    "count": 27
   }
 }
